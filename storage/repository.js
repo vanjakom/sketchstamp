@@ -155,5 +155,12 @@ window.SKETCHSTAMP_REPOSITORY = [
     latitude: 44.84610,
     date: "20261205",
     image: "storage/vanjakom/20.41473@44.84610@20261205.jpg"
+  },
+  {
+    user: "vanjakom",
+    longitude: 20.40750,
+    latitude: 44.84396,
+    date: "20261211",
+    image: "storage/vanjakom/20.40750@44.84396@20261211.jpg"
   }
 ];

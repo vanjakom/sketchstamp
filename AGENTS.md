@@ -113,3 +113,4 @@ Still to verify by hand: domains (sketchstamp.com / .app / .io), App Store and G
 - 2026-11-08 — User pages: `user/index.html?name=<user>` (dynamic, from `repository.js`) plus `404.html` redirect for `/user/<user>` on GitHub Pages. User names in map popups and timeline link to it.
 - 2026-11-09 — Added `storage/vanjakom/18.81868@47.49527@20261108.jpg` (MOL Fresh Corner restaurant, an old stove).
 - 2026-12-05 — Added `storage/vanjakom/20.41473@44.84610@20261205.jpg` (Moon.ze, Zemun). Coordinates on paper written `lon, lat` instead of `lon@lat`; same order.
+- 2026-12-11 — Added `storage/vanjakom/20.40750@44.84396@20261211.jpg` (Bosiljak, window with gingerbread figure).
